@@ -667,11 +667,7 @@ jamaica,2026-05-25,MOD16A2.061,ET_500m,27.5
 jamaica,2026-05-25,MOD16A2.061,PET_500m,45.2
 jamaica,2026-05-25,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0.219475
 jamaica,2026-05-27,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0.3091235
-jamaica,2026-05-27,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.322903075
-jamaica,2026-05-28,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.3201601625
-jamaica,2026-05-29,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.31765073749999995
 jamaica,2026-05-30,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0.2287871
-jamaica,2026-05-30,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.3157045625
 jamaica,2026-05-31,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.3135204875
 jamaica,2026-06-01,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.3107942
 jamaica,2026-06-02,MOD16A2.061,ET_500m,19.7
@@ -965,6 +961,10 @@ jamaica,2026-11-20,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0
 jamaica,2026-11-20,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.3768394625
 jamaica,2026-11-21,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.37384544999999997
 jamaica,2026-11-22,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0.2085549
+jamaica,2026-11-22,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.37174217499999995
+jamaica,2026-11-23,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.37009013749999997
+jamaica,2026-11-24,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.3676216
+jamaica,2026-11-25,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.36499441250000003
 trinidad,2023-11-17,MOD13Q1.061,_250m_16_days_NDVI,0.7763
 trinidad,2023-11-17,MOD16A2.061,ET_500m,27.9
 trinidad,2023-11-17,MOD16A2.061,PET_500m,48.1
@@ -1635,11 +1635,7 @@ trinidad,2026-05-25,MOD13Q1.061,_250m_16_days_NDVI,0.5797
 trinidad,2026-05-25,MOD16A2.061,ET_500m,19.9
 trinidad,2026-05-25,MOD16A2.061,PET_500m,44.3
 trinidad,2026-05-26,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0.5322688
-trinidad,2026-05-27,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.16862145
 trinidad,2026-05-28,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0.2923804
-trinidad,2026-05-28,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.16770960000000001
-trinidad,2026-05-29,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.16679475
-trinidad,2026-05-30,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.16816732499999998
 trinidad,2026-05-31,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0.5322688
 trinidad,2026-05-31,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.1749325375
 trinidad,2026-06-01,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.1761201125
@@ -1931,3 +1927,7 @@ trinidad,2026-11-19,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.1963368875
 trinidad,2026-11-20,SPL3SMP_E.006,Soil_Moisture_Retrieval_Data_AM_soil_moisture,0.3524213
 trinidad,2026-11-20,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.19807514999999998
 trinidad,2026-11-21,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.199185725
+trinidad,2026-11-22,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.2009505625
+trinidad,2026-11-23,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.1978184125
+trinidad,2026-11-24,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.1986533875
+trinidad,2026-11-25,SPL4SMGP.008,Geophysical_Data_sm_rootzone,0.20036732499999999
