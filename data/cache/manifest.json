@@ -1,34 +1,34 @@
 {
   "datasets": {
     "NASA POWER": {
-      "updated": "2026-12-21T18:54:17+00:00",
+      "updated": "2026-12-24T16:27:19+00:00",
       "status": "ok",
       "farms": 2,
       "period": "1996-2025 + last 45 days"
     },
     "ISRIC SoilGrids": {
-      "updated": "2026-12-21T18:54:17+00:00",
+      "updated": "2026-12-24T16:27:19+00:00",
       "status": "ok",
       "farms": 2,
       "errors": []
     },
     "NASA SRTM": {
-      "updated": "2026-12-21T18:54:17+00:00",
+      "updated": "2026-12-24T16:27:19+00:00",
       "status": "ok",
       "farms": 2
     },
     "GPM IMERG": {
-      "updated": "2026-12-21T19:06:15+00:00",
+      "updated": "2026-12-24T16:43:10+00:00",
       "status": "partial",
       "farms": 1,
       "note": "IMERG V07 daily: Final (gauge-adjusted) where available, else Late (~1 day behind)",
       "errors": [
-        "jamaica 2026-08-23..2026-12-20: OPeNDAP: no values || Giovanni: GPM_3IMERGDF_07_precipitation: HTTP 404 'Data, GPM_3IMERGDF_07_precipitation, was not found for the requested time range 2026-08-23T00:00:00/2026-12-20T23:59:59.'; GPM_3IMERGHH_07_precipitation: HTTP 404 'Data, GPM_3IMERGHH_07_precipitation, was not found for the requested time range 2026-08-23T00:00:00/2026-12-20T23:59:59.'",
-        "trinidad 2026-08-23..2026-12-20: OPeNDAP: 2026-08-23 late: HTTPSConnectionPool(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Max retries exceeded with url: /opendap/GPM_L3/GPM_3IMERGDL.07/2026/08/3B-DAY-L.MS.MRG.3IMER || Giovanni: GPM_3IMERGDF_07_precipitation: HTTP 404 'Data, GPM_3IMERGDF_07_precipitation, was not found for the requested time range 2026-08-23T00:00:00/2026-12-20T23:59:59.'; GPM_3IMERGHH_07_precipitation: HTTP 404 'Data, GPM_3IMERGHH_07_precipitation, was not found for the requested time range 2026-08-23T00:00:00/2026-12-20T23:59:59.'"
+        "jamaica 2026-08-26..2026-12-23: OPeNDAP: no values || Giovanni: GPM_3IMERGDF_07_precipitation: HTTP 404 'Data, GPM_3IMERGDF_07_precipitation, was not found for the requested time range 2026-08-26T00:00:00/2026-12-23T23:59:59.'; GPM_3IMERGHH_07_precipitation: HTTP 404 'Data, GPM_3IMERGHH_07_precipitation, was not found for the requested time range 2026-08-26T00:00:00/2026-12-23T23:59:59.'",
+        "trinidad 2026-08-26..2026-12-23: OPeNDAP: 2026-08-26 late: HTTPSConnectionPool(host='gpm1.gesdisc.eosdis.nasa.gov', port=443): Read timed out. (read timeout=60) || Giovanni: GPM_3IMERGDF_07_precipitation: HTTP 404 'Data, GPM_3IMERGDF_07_precipitation, was not found for the requested time range 2026-08-26T00:00:00/2026-12-23T23:59:59.'; GPM_3IMERGHH_07_precipitation: HTTP 404 'Data, GPM_3IMERGHH_07_precipitation, was not found for the requested time range 2026-08-26T00:00:00/2026-12-23T23:59:59.'"
       ]
     },
     "NOAA IBTrACS (current season)": {
-      "updated": "2026-12-21T19:18:19+00:00",
+      "updated": "2026-12-24T16:43:26+00:00",
       "status": "ok",
       "storms": 8,
       "seasons_after": 2025,
@@ -42,62 +42,55 @@
         "ISAIAS",
         "JOSEPHINE"
       ],
-      "rows": 25508,
+      "rows": 25571,
       "latest_season": 2027,
       "atlantic_new": 458
     },
     "NASA AppEEARS (SMAP, MODIS NDVI + ET)": {
-      "updated": "2026-12-21T19:18:17+00:00",
-      "status": "pending",
+      "updated": "2026-12-24T16:43:24+00:00",
+      "status": "ok",
       "groups": {
         "core": {
-          "status": "pending",
-          "collected": "2026-12-11T02:47:01+00:00",
-          "rows": 1030,
+          "status": "ok",
+          "collected": "2026-12-24T16:43:17+00:00",
+          "rows": 1025,
           "layers": [
             "MOD13Q1.061:_250m_16_days_NDVI",
             "SPL3SMP_E.006:Soil_Moisture_Retrieval_Data_AM_soil_moisture"
           ],
-          "latest": "2026-12-06",
-          "task_status": "submitted"
+          "latest": "2026-12-19"
         },
         "et": {
-          "status": "pending",
-          "collected": "2026-12-11T02:47:04+00:00",
-          "rows": 548,
+          "status": "ok",
+          "collected": "2026-12-24T16:43:21+00:00",
+          "rows": 544,
           "layers": [
             "MOD16A2.061:ET_500m",
             "MOD16A2.061:PET_500m"
           ],
-          "latest": "2026-11-17",
-          "task_status": "submitted"
+          "latest": "2026-11-25"
         },
         "rootzone": {
-          "status": "pending",
-          "collected": "2026-12-17T16:01:48+00:00",
-          "rows": 356,
+          "status": "ok",
+          "collected": "2026-12-24T16:43:24+00:00",
+          "rows": 358,
           "layers": [
             "SPL4SMGP.008:Geophysical_Data_sm_rootzone"
           ],
-          "latest": "2026-12-12",
-          "task_status": "submitted"
+          "latest": "2026-12-19"
         }
       },
-      "pending": [
-        "core",
-        "et",
-        "rootzone"
-      ]
+      "pending": []
     },
     "NOAA ENSO (ONI)": {
-      "updated": "2026-12-21T19:18:21+00:00",
+      "updated": "2026-12-24T16:43:28+00:00",
       "status": "ok",
       "latest": "SON 2026",
       "anomaly": 2.73,
       "phase": "El Ni\u00f1o"
     },
     "NAMDEVCO wholesale prices": {
-      "updated": "2026-12-21T19:18:22+00:00",
+      "updated": "2026-12-24T16:43:29+00:00",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://data.gov.tt/api/3/action/package_search?q=namdevco+wholesale+prices&rows=30"
     },
@@ -118,7 +111,7 @@
       ]
     },
     "Farming news headlines (saved copy)": {
-      "updated": "2026-12-21T19:18:20+00:00",
+      "updated": "2026-12-24T16:43:27+00:00",
       "status": "ok",
       "counts": {
         "Trinidad and Tobago": 10,
@@ -132,48 +125,6 @@
     "jamaica",
     "trinidad"
   ],
-  "generated": "2026-12-21T19:18:22+00:00",
-  "appeears_tasks": {
-    "core": {
-      "task_id": "6509d832-b64a-4066-8823-2122e8b5fffc",
-      "layers": [
-        {
-          "product": "SPL3SMP_E.006",
-          "layer": "Soil_Moisture_Retrieval_Data_AM_soil_moisture"
-        },
-        {
-          "product": "MOD13Q1.061",
-          "layer": "_250m_16_days_NDVI"
-        }
-      ],
-      "submitted": "2026-12-21T19:06:26+00:00",
-      "state": "pending"
-    },
-    "et": {
-      "task_id": "444b1042-79ac-4237-8dec-f799b8250e41",
-      "layers": [
-        {
-          "product": "MOD16A2.061",
-          "layer": "ET_500m"
-        },
-        {
-          "product": "MOD16A2.061",
-          "layer": "PET_500m"
-        }
-      ],
-      "submitted": "2026-12-21T19:06:32+00:00",
-      "state": "pending"
-    },
-    "rootzone": {
-      "task_id": "3d7f606c-3cf7-495c-bfee-8db80787c7ff",
-      "layers": [
-        {
-          "product": "SPL4SMGP.008",
-          "layer": "Geophysical_Data_sm_rootzone"
-        }
-      ],
-      "submitted": "2026-12-21T19:06:39+00:00",
-      "state": "pending"
-    }
-  }
+  "generated": "2026-12-24T16:43:29+00:00",
+  "appeears_tasks": {}
 }
